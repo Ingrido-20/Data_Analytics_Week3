@@ -1,0 +1,11 @@
+column_name,description
+record_id,Unique operational event identifier.
+event_timestamp_utc,Timestamp when the operational reading occurred.
+source_system,Origin type used to practice multi-source extraction.
+flow_rate_lpm,Flow rate in litres per minute; blank for missing-record rows.
+pressure_psi,Pipeline pressure in PSI; blank for missing-record rows.
+api_weather_condition,Weather field from the API-style source; null for null-record rows.
+scraped_market_price_usd_bbl,Market price field from the scrapeable HTML source; null for null-record rows.
+quality_issue_type,"VALID, MISSING_RECORD, or NULL_RECORD."
+missing_record_flag,1 for the 800 records with missing operational measurements.
+null_record_flag,1 for the 200 records with null API/scraped payload fields.
